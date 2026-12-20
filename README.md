@@ -40,13 +40,17 @@ verified list.
 
 ## Get started
 
-1. Download the file for your system from the
-   [latest release](https://github.com/AirNoxWallet/airnox-desktop-wallet/releases/latest)
-   or from [airnox.app/download](https://airnox.app/download).
+1. Download the file for your system from
+   [airnox.app/download](https://airnox.app/download) or from the
+   [releases](https://github.com/AirNoxWallet/airnox-desktop-wallet/releases):
+   take the newest one that has a file for your system.
 2. Check its signature, as below.
 3. **Windows:** run the installer. If Windows asks about the publisher, choose
    "More info", then "Run anyway". **Linux:** make the AppImage executable with
    `chmod +x FILE` and start it; on some systems it needs the `fuse3` package.
+   **macOS** (Apple silicon, 14.4 or newer): open the disk image and drag AirNox
+   Wallet to Applications. macOS stops its first start: close the warning with
+   "Done", then press "Open Anyway" in System Settings, Privacy & Security.
 4. Create a wallet or import yours, and write the recovery phrase down on paper.
 
 ## Check your download
@@ -64,6 +68,12 @@ On Linux this prints the name of your file and `OK`:
 
 ```sh
 sha256sum --ignore-missing -c SHA256SUMS
+```
+
+On macOS the same check is:
+
+```sh
+shasum -a 256 --ignore-missing -c SHA256SUMS
 ```
 
 On Windows, in PowerShell, this prints `True` (put the name of your file in place
